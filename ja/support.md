@@ -49,6 +49,6 @@ moplanetapps@gmail.com
 
 ## 情報
 
-- バージョン：1.1.6
+- バージョン：1.1.7
 - 開発：moPlanet
 - プライバシーポリシー：https://motoday.moplanet.net/ja/privacy
